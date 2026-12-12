@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History Quiz - Thử Thách Kiến Thức Lịch Sử 11</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Chuyển đổi chế độ tối" title="Chuyển đổi chủ đề">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="5"></circle>
+                <line x1="12" y1="1" x2="12" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="23"></line>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                <line x1="1" y1="12" x2="3" y2="12"></line>
+                <line x1="21" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+        </button>
+
+        <!-- Start Screen -->
+        <div class="screen start-screen" id="startScreen">
+            <div class="card">
+                <header class="screen-header">
+                    <h1>History Quiz - Trắc Nghiệm Lịch Sử 11</h1>
+                    <p class="subtitle">Đề Kiểm Tra Giữa Kì I - Mã 104</p>
+                </header>
+
+                <div class="settings-grid">
+                    <div class="setting-group">
+                        <label for="partSelect">Phần thi</label>
+                        <select id="partSelect">
+                            <option value="all">Tất cả các phần (18 câu)</option>
+                            <option value="part1">Phần I: Trắc nghiệm (12 câu)</option>
+                            <option value="part2">Phần II: Đúng/Sai (16 ý)</option>
+                            <option value="part3">Phần III: Tự luận (2 câu)</option>
+                        </select>
+                    </div>
+                    <div class="setting-group">
+                        <label for="timerSelect">Thời gian làm bài</label>
+                        <select id="timerSelect">
+                            <option value="0">Tắt</option>
+                            <option value="2700">45 phút (chuẩn đề thi)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="start-info">
+                    <p><strong>Nguồn:</strong> Đề kiểm tra giữa kì I - Môn Lịch Sử 11 - Trường THPT Nam Hà</p>
+                    <p>Phần I: Trắc nghiệm 12 câu (3,0 Điểm) - Chủ nghĩa tư bản, Cách mạng tư sản, Đế quốc chủ nghĩa</p>
+                    <p>Phần II: Đúng/Sai 4 câu × 4 ý = 16 ý (4,0 Điểm) - Thuộc địa, An ninh, Khu vực hóa, Kinh tế tri thức</p>
+                    <p>Phần III: Tự luận 2 câu (3,0 Điểm) - Tiền đề xã hội cách mạng, Triết học Ánh sáng</p>
+                    <p><em>Chọn "Tất cả các phần" để làm liên tiếp 18 đơn vị câu hỏi theo thứ tự Phần I → II → III</em></p>
+                </div>
+
+                <button class="btn btn-primary btn-large" id="startBtn">Bắt Đầu Bài Kiểm Tra</button>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div class="screen quiz-screen" id="quizScreen" hidden>
+            <header class="quiz-header">
+                <div class="progress-container">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="progress-text" id="progressText">Câu 1 của 18</span>
+                </div>
+                <div class="timer-display" id="timerDisplay" hidden>
+                    <span class="timer-label">Còn lại:</span>
+                    <span class="timer-value" id="timerValue">45:00</span>
+                </div>
+                <div class="score-display" id="scoreDisplay">
+                    <span class="score-correct" id="correctCount">✓ 0</span>
+                    <span class="score-incorrect" id="incorrectCount">✗ 0</span>
+                </div>
+            </header>
+
+            <main class="quiz-main">
+                <div class="card question-card">
+                    <div class="question-header">
+                        <span class="question-category" id="questionCategory"></span>
+                        <span class="question-difficulty" id="questionDifficulty"></span>
+                    </div>
+                    <h2 class="question-text" id="questionText"></h2>
+
+                    <div class="options-container" id="optionsContainer" role="group" aria-label="Các lựa chọn đáp án">
+                        <!-- Options will be inserted here -->
+                    </div>
+
+                    <div class="feedback" id="feedback" hidden>
+                        <div class="feedback-icon" id="feedbackIcon"></div>
+                        <p class="feedback-text" id="feedbackText"></p>
+                        <p class="feedback-explanation" id="feedbackExplanation"></p>
+                    </div>
+
+                    <div class="quiz-actions">
+                        <button class="btn btn-secondary" id="nextBtn" hidden>Câu Tiếp Theo</button>
+                        <button class="btn btn-primary" id="submitBtn">Gửi Đáp Án</button>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Results Screen -->
+        <div class="screen results-screen" id="resultsScreen" hidden>
+            <div class="card">
+                <header class="screen-header">
+                    <h1>Hoàn Thành Bài Kiểm Tra!</h1>
+                    <p class="subtitle">Kết Quả Của Bạn</p>
+                </header>
+
+                <div class="results-summary">
+                    <div class="score-circle" id="scoreCircle">
+                        <svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+                            <circle class="bg-circle" cx="80" cy="80" r="70"></circle>
+                            <circle class="progress-circle" cx="80" cy="80" r="70"></circle>
+                        </svg>
+                        <span class="score-percentage" id="scorePercentage">0%</span>
+                    </div>
+                    <div class="score-stats">
+                        <div class="stat">
+                            <span class="stat-value" id="finalCorrect">0</span>
+                            <span class="stat-label">Đúng</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value" id="finalIncorrect">0</span>
+                            <span class="stat-label">Sai</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value" id="finalTotal">0</span>
+                            <span class="stat-label">Tổng</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="results-breakdown" id="resultsBreakdown">
+                    <h3>Xem Lại Câu Hỏi</h3>
+                    <div class="review-list" id="reviewList"></div>
+                </div>
+
+                <div class="results-actions">
+                    <button class="btn btn-secondary" id="retryBtn">Làm Lại</button>
+                    <button class="btn btn-primary" id="newPartBtn">Chọn Phần Khác</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
