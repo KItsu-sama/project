@@ -1,0 +1,1437 @@
+{
+  "taxonomy": [
+    {
+      "id": "51907294-bcb3-408d-bcef-78bb1c2752ce",
+      "parent_id": null,
+      "level": "subject",
+      "name": "Lịch sử",
+      "path": "history"
+    },
+    {
+      "id": "7f8713a5-c025-45e5-9f43-3265fb24fdd2",
+      "parent_id": "51907294-bcb3-408d-bcef-78bb1c2752ce",
+      "level": "grade",
+      "name": "Khối 11",
+      "path": "history/11"
+    },
+    {
+      "id": "a57c70cb-7e96-4323-8c8f-ebb16cc5ff42",
+      "parent_id": "7f8713a5-c025-45e5-9f43-3265fb24fdd2",
+      "level": "topic",
+      "name": "Chủ nghĩa tư bản",
+      "path": "history/11/capitalism"
+    },
+    {
+      "id": "2d4d613f-a90e-40db-ac44-3260c9330b6d",
+      "parent_id": "7f8713a5-c025-45e5-9f43-3265fb24fdd2",
+      "level": "topic",
+      "name": "Đế quốc chủ nghĩa",
+      "path": "history/11/imperialism"
+    },
+    {
+      "id": "e6eeb7df-7478-4fd6-9ceb-40e642dc8b42",
+      "parent_id": "7f8713a5-c025-45e5-9f43-3265fb24fdd2",
+      "level": "topic",
+      "name": "Cách mạng Pháp 1789",
+      "path": "history/11/french-revolution"
+    },
+    {
+      "id": "7a154d98-38d2-40ff-a36b-278e917ad0d1",
+      "parent_id": "7f8713a5-c025-45e5-9f43-3265fb24fdd2",
+      "level": "topic",
+      "name": "Duy tân Minh Trị",
+      "path": "history/11/meiji-restoration"
+    },
+    {
+      "id": "9f076238-9f9a-424b-b511-2e61ad73e30a",
+      "parent_id": "7f8713a5-c025-45e5-9f43-3265fb24fdd2",
+      "level": "topic",
+      "name": "Thực dân Pháp ở Việt Nam",
+      "path": "history/11/colonialism"
+    },
+    {
+      "id": "b4a4cd73-5662-4d60-aa6f-0d23cafd84de",
+      "parent_id": "7f8713a5-c025-45e5-9f43-3265fb24fdd2",
+      "level": "topic",
+      "name": "CNTC hiện đại",
+      "path": "history/11/modern-capitalism"
+    },
+    {
+      "id": "71ee5081-fb9f-4979-b833-fe2dda76ac5a",
+      "parent_id": "7f8713a5-c025-45e5-9f43-3265fb24fdd2",
+      "level": "topic",
+      "name": "Tổ chức độc quyền",
+      "path": "history/11/monopoly"
+    },
+    {
+      "id": "289eb5cf-2001-4703-b500-0440b0c37ad6",
+      "parent_id": "7f8713a5-c025-45e5-9f43-3265fb24fdd2",
+      "level": "topic",
+      "name": "Triết học Ánh sáng",
+      "path": "history/11/enlightenment"
+    },
+    {
+      "id": "a6d919fa-61be-4670-9dfd-289e3d44e33e",
+      "parent_id": "a57c70cb-7e96-4323-8c8f-ebb16cc5ff42",
+      "level": "subtopic",
+      "name": "Thời kỳ xác lập CNTC",
+      "path": "history/11/capitalism/establishment"
+    },
+    {
+      "id": "e76b41a6-44f6-4613-83b1-b293a47ac208",
+      "parent_id": "71ee5081-fb9f-4979-b833-fe2dda76ac5a",
+      "level": "subtopic",
+      "name": "Hình thành độc quyền",
+      "path": "history/11/monopoly/formation"
+    },
+    {
+      "id": "28da5dbc-4c5d-4bbc-a296-f8b6cc7d734c",
+      "parent_id": "2d4d613f-a90e-40db-ac44-3260c9330b6d",
+      "level": "subtopic",
+      "name": "Hệ thống thuộc địa",
+      "path": "history/11/imperialism/colonies"
+    },
+    {
+      "id": "6827651f-1bc3-49e9-88f7-a4217a20e74d",
+      "parent_id": "2d4d613f-a90e-40db-ac44-3260c9330b6d",
+      "level": "subtopic",
+      "name": "Phương thức xâm lược",
+      "path": "history/11/imperialism/methods"
+    },
+    {
+      "id": "ebc1f6f1-0a17-4ee3-b138-4202d3b767e7",
+      "parent_id": "b4a4cd73-5662-4d60-aa6f-0d23cafd84de",
+      "level": "subtopic",
+      "name": "Đặc điểm CNTC hiện đại",
+      "path": "history/11/modern-capitalism/features"
+    },
+    {
+      "id": "c996fde0-5cf7-4357-af52-9f8a8ed61daa",
+      "parent_id": "b4a4cd73-5662-4d60-aa6f-0d23cafd84de",
+      "level": "subtopic",
+      "name": "Tiềm năng CNTC hiện đại",
+      "path": "history/11/modern-capitalism/potential"
+    },
+    {
+      "id": "fb558910-a718-497c-9df6-7c14aaf22741",
+      "parent_id": "e6eeb7df-7478-4fd6-9ceb-40e642dc8b42",
+      "level": "subtopic",
+      "name": "Nguyên nhân Cách mạng Pháp",
+      "path": "history/11/french-revolution/causes"
+    },
+    {
+      "id": "1c213e73-d559-4c81-bcf3-25596d512f87",
+      "parent_id": "289eb5cf-2001-4703-b500-0440b0c37ad6",
+      "level": "subtopic",
+      "name": "Tác động Triết học Ánh sáng",
+      "path": "history/11/enlightenment/impact"
+    },
+    {
+      "id": "7fb1e721-e74a-47b4-84ea-b4c1269b2264",
+      "parent_id": "7a154d98-38d2-40ff-a36b-278e917ad0d1",
+      "level": "subtopic",
+      "name": "Duy tân Minh Trị",
+      "path": "history/11/meiji-restoration/overview"
+    },
+    {
+      "id": "07458cab-4264-4ac6-bfb9-c08fc4a2045c",
+      "parent_id": "9f076238-9f9a-424b-b511-2e61ad73e30a",
+      "level": "subtopic",
+      "name": "Kinh tế thuộc địa Pháp",
+      "path": "history/11/colonialism/economy"
+    },
+    {
+      "id": "f3eda5c2-9a14-4d72-90a7-ba26a074ef2a",
+      "parent_id": "a57c70cb-7e96-4323-8c8f-ebb16cc5ff42",
+      "level": "subtopic",
+      "name": "Mục tiêu cách mạng tư sản",
+      "path": "history/11/capitalism/revolution-goals"
+    },
+    {
+      "id": "863ca526-945a-4f45-a817-2319069d60e4",
+      "parent_id": "a57c70cb-7e96-4323-8c8f-ebb16cc5ff42",
+      "level": "subtopic",
+      "name": "Tiền đề xã hội",
+      "path": "history/11/capitalism/social-premise"
+    },
+    {
+      "id": "2fc73c86-1597-44e0-816b-7c1c43ea4073",
+      "parent_id": "71ee5081-fb9f-4979-b833-fe2dda76ac5a",
+      "level": "subtopic",
+      "name": "Quyền lực độc quyền Mỹ",
+      "path": "history/11/monopoly/us-power"
+    }
+  ],
+  "question_groups": [
+    {
+      "id": "acce4f9c-30d8-47d0-9800-44c66102067d",
+      "stem": [
+        {
+          "type": "text",
+          "text": "Bảng thống kê diện tích và dân số thuộc địa của 4 nước đế quốc (Anh, Pháp, Đức, Nga) năm 1914:\n- Anh: 33,5 triệu km², 393,5 triệu dân\n- Nga: 17,4 triệu km², 129,4 triệu dân\n- Pháp: 10,6 triệu km², 55,5 triệu dân\n- Đức: 2,9 triệu km², 12,3 triệu dân"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "d33a4932-ecc4-402c-812a-8ecceb7d5058",
+      "stem": [
+        {
+          "type": "text",
+          "text": "Cuối thế kỉ XIX đầu thế kỉ XX, các nước tư bản chủ nghĩa chuyển sang giai đoạn đế quốc chủ nghĩa. Các nước đế quốc xâm lược thuộc địa bằng nhiều phương thức khác nhau. Chủ nghĩa đế quốc ra đời gắn liền với chính sách mở rộng và duy trì quyền kiểm soát hoặc ảnh hưởng đối với các quốc gia hay dân tộc yếu hơn. Sử dụng sức mạnh quân sự là phương thức xâm lược thuộc địa chủ yếu của các nước tư bản châu Âu."
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "a84081dc-e5a3-4a37-aae0-a8a9bee1e0d7",
+      "stem": [
+        {
+          "type": "text",
+          "text": "Sơ đồ tiềm năng của Chủ nghĩa tư bản hiện đại:\n- Có ưu thế trong việc sử dụng những thành tựu của cách mạng khoa học - kỹ thuật\n- Có bề dày kinh nghiệm và phương pháp quản lý kinh tế\n- Có khả năng tự điều chỉnh để tồn tại và phát triển\n- Trong tương lai, các nước tư bản phát triển trở thành trung tâm kinh tế, tài chính thế giới"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "363ffda7-234e-4dd6-9d79-4d8383801675",
+      "stem": [
+        {
+          "type": "text",
+          "text": "Bức tranh biếm họa \"Quyền lực các tổ chức độc quyền ở Mỹ\": Hình ảnh một con mãng xà khổng lồ (trên người có chữ 'monopoly') quấn chặt vào Nhà Trắng (White House), há miệng đe dọa nuốt chửng."
+        }
+      ],
+      "media": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "77a10b20-c2d5-4b5f-915a-7961b1f51dad",
+      "node_id": "e76b41a6-44f6-4613-83b1-b293a47ac208",
+      "question_type": "single_choice",
+      "content": [
+        {
+          "type": "text",
+          "text": "Đâu không phải một loại tổ chức độc quyền?"
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Syndicate"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Composition"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Cartel"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Trust"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "single_choice",
+        "correct_index": 1
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Composition không phải là một loại tổ chức độc quyền. Các loại tổ chức độc quyền chính: Cartel, Syndicate, Trust, Concern, Konzern."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "8852dc9b-dd8f-478a-b102-5f19bc321a8f",
+      "node_id": "ebc1f6f1-0a17-4ee3-b138-4202d3b767e7",
+      "question_type": "single_choice",
+      "content": [
+        {
+          "type": "text",
+          "text": "Đặc điểm mới của Chủ nghĩa tư bản hiện đại là"
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Chủ nghĩa tư bản tự do cạnh tranh"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Chủ nghĩa tư bản toàn cầu hóa"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Chủ nghĩa tư bản độc quyền"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Chủ nghĩa tư bản công nghiệp"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "single_choice",
+        "correct_index": 1
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Chủ nghĩa tư bản toàn cầu hóa là đặc điểm mới của CNTC hiện đại, khác với CNTC độc quyền (giai đoạn trước) và CNTC tự do cạnh tranh (giai đoạn đầu)."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "96219056-e2d7-4c88-9ff5-06e47488ddf1",
+      "node_id": "ebc1f6f1-0a17-4ee3-b138-4202d3b767e7",
+      "question_type": "single_choice",
+      "content": [
+        {
+          "type": "text",
+          "text": "Một trong những biểu hiện mới tiêu biểu của chủ nghĩa tư bản hiện đại là gì?"
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Sự đảm bảo công bằng tài chính và nguồn nhân lực chất lượng cao giữa các công ty lớn với các công ty nhỏ"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sự kết hợp khoa học công nghệ hiện đại với những giá trị truyền thống được đề cao"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sự kết hợp sức mạnh kinh tế của các tổ chức độc quyền tư nhân với sức mạnh chính trị của nhà nước tư bản"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Tất cả các đáp án trên"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "single_choice",
+        "correct_index": 2
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Biểu hiện mới tiêu biểu của CNTC hiện đại là sự kết hợp (liên minh) giữa sức mạnh kinh tế của các tổ chức độc quyền tư nhân với sức mạnh chính trị của nhà nước tư bản - hình thành độc quyền nhà nước."
+        }
+      ],
+      "difficulty": 3,
+      "points": 0.25
+    },
+    {
+      "id": "475407ba-2248-415c-bf43-ff8ee44f0149",
+      "node_id": "863ca526-945a-4f45-a817-2319069d60e4",
+      "question_type": "single_choice",
+      "content": [
+        {
+          "type": "text",
+          "text": "Vào thế kỉ XVI đến đầu thế kỉ XX, giai cấp nào sau đây tuy giàu có về kinh tế nhưng không có quyền lực chính trị tương xứng trong xã hội?"
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Giai cấp nông dân, dân nghèo thành thị"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Quý tộc phong kiến, địa chủ"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Giai cấp tư sản và đồng minh"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Giai cấp công nhân, thợ thủ công"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "single_choice",
+        "correct_index": 2
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Giai cấp tư sản và đồng minh trong giai đoạn này đã tích lũy được lực lượng kinh tế nhưng chưa nắm được quyền lực chính trị (do quyền lực còn thuộc về quý tộc phong kiến/nhà vua)."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "cbb0544a-7db6-4a98-ae55-6dad13bfe0d4",
+      "node_id": "07458cab-4264-4ac6-bfb9-c08fc4a2045c",
+      "question_type": "single_choice",
+      "content": [
+        {
+          "type": "text",
+          "text": "Tình hình kinh tế nông nghiệp ở Pháp đến giữa thế kỉ XVIII, có đặc điểm là"
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "được cơ giới hóa toàn bộ"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "nông nghiệp phát triển nhanh chóng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "nông nghiệp vẫn rất lạc hậu"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "phụ thuộc vào bên ngoài"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "single_choice",
+        "correct_index": 2
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Nông nghiệp Pháp giữa thế kỉ XVIII vẫn rất lạc hậu, sản xuất thủ công, công cụ làm việc thô sơ, phương pháp canh tác lạc hậu - đây là một trong những nguyên nhân dẫn đến Cách mạng Pháp 1789."
+        }
+      ],
+      "difficulty": 1,
+      "points": 0.25
+    },
+    {
+      "id": "bfca5a49-15b3-4716-bbcd-50036a3bdb9a",
+      "node_id": "7fb1e721-e74a-47b4-84ea-b4c1269b2264",
+      "question_type": "single_choice",
+      "content": [
+        {
+          "type": "text",
+          "text": "Ở châu Á, cuộc Duy tân Minh Trị bắt đầu từ năm 1868, đã đưa Nhật Bản:"
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Từ một nước phong kiến trở thành nước tư bản chủ nghĩa"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Từ một nước cộng sản chủ nghĩa trở thành một nước tư bản chủ nghĩa"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Từ một nước phong kiến trở thành nước vô sản chủ nghĩa"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Từ một nước với chế độ quân chủ lập hiến trở thành một nước với chế độ cộng hoà tổng thống"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "single_choice",
+        "correct_index": 0
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Duy tân Minh Trị (1868) đã chuyển Nhật Bản từ chế độ phong kiến (Bakufu Tokugawa) sang nước tư bản chủ nghĩa hiện đại theo mô hình phương Tây."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "83e7eee9-8d0a-406b-bc1a-3570294bbca0",
+      "node_id": "a6d919fa-61be-4670-9dfd-289e3d44e33e",
+      "question_type": "single_choice",
+      "content": [
+        {
+          "type": "text",
+          "text": "Thời kỳ xác lập chủ nghĩa tư bản là thời kỳ:"
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Hình thành độc quyền"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Áp bức bóc lột của chính quyền đối với giai cấp tư sản"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Áp bức đè nén của giai cấp tư sản đối với chính quyền"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Tự do cạnh tranh"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "single_choice",
+        "correct_index": 3
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Thời kỳ xác lập CNTC (từ thế kỉ XVI đến giữa thế kỉ XIX) là thời kỳ tư bản chủ nghĩa tự do cạnh tranh, chưa hình thành độc quyền."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "efd7ba8f-0c0a-4018-977e-f5474793e53f",
+      "node_id": "fb558910-a718-497c-9df6-7c14aaf22741",
+      "question_type": "single_choice",
+      "content": [
+        {
+          "type": "text",
+          "text": "Lực lượng nào sau đây thuộc Đẳng cấp thứ nhất trong xã hội Pháp (từ cuối thế kỉ XVIII)?"
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Tăng lữ Giáo hội"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Bình dân thành thị"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Giai cấp tư sản"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Nông dân"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "single_choice",
+        "correct_index": 0
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Đẳng cấp thứ nhất (Đẳng cấp Thần quyền) là Tăng lữ Giáo hội. Đẳng cấp thứ hai là Quý tộc. Đẳng cấp thứ ba bao gồm Tư sản, nông dân, công nhân..."
+        }
+      ],
+      "difficulty": 1,
+      "points": 0.25
+    },
+    {
+      "id": "2a59581c-7a25-4f2a-b5eb-41b75a01e07f",
+      "node_id": "f3eda5c2-9a14-4d72-90a7-ba26a074ef2a",
+      "question_type": "single_choice",
+      "content": [
+        {
+          "type": "text",
+          "text": "Mục tiêu đấu tranh của các cuộc cách mạng tư sản từ giữa thế kỉ XVI đến đầu thế kỉ XX là"
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "xác lập sự thống trị của chủ nghĩa thực dân"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "xóa bỏ ách áp bức bóc lột của phong kiến, thực dân"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "đưa giai cấp công nhân lên nắm chính quyền"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "xóa bỏ triệt để những mâu thuẫn trong xã hội"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "single_choice",
+        "correct_index": 1
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Mục tiêu của cách mạng tư sản là xóa bỏ chế độ phong kiến, thực dân để xác lập chế độ tư bản chủ nghĩa - quyền lực của giai cấp tư sản."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "a0e14c3e-ea71-4567-8fa7-77fb6533ac33",
+      "node_id": "28da5dbc-4c5d-4bbc-a296-f8b6cc7d734c",
+      "question_type": "single_choice",
+      "content": [
+        {
+          "type": "text",
+          "text": "Trong số các nước đế quốc, nước nào được mệnh danh là 'đế quốc mà Mặt Trời không bao giờ lặn'?"
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Anh"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Pháp"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Mỹ"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Đức"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "single_choice",
+        "correct_index": 0
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Anh được mệnh danh là 'đế quốc mà Mặt Trời không bao giờ lặn' vì hệ thống thuộc địa của Anh trải rộng khắp các lục địa, luôn có mặt trời chiếu rọi vào ít nhất một thuộc địa."
+        }
+      ],
+      "difficulty": 1,
+      "points": 0.25
+    },
+    {
+      "id": "2d673aaa-357a-4167-a883-b37dcded854b",
+      "node_id": "6827651f-1bc3-49e9-88f7-a4217a20e74d",
+      "question_type": "single_choice",
+      "content": [
+        {
+          "type": "text",
+          "text": "Chính sách cai trị hà khắc của chính quốc đối với thuộc địa về kinh tế đã"
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "tạo ra rào cản đối với sự phát triển kinh tế tư bản chủ nghĩa"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "hình thành thị trường dân tộc thống nhất ở các nước"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "làm suy thoái và trầm trọng hơn các ngành kinh tế"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "thúc đẩy kinh tế tư bản chủ nghĩa phát triển mạnh mẽ"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "single_choice",
+        "correct_index": 0
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Chính sách cai trị hà khắc, bóc lột của chính quốc (chế độ độc quyền thương mại, cấm công nghiệp hóa thuộc địa...) tạo ra rào cản lớn cho sự phát triển kinh tế tư bản chủ nghĩa tại các thuộc địa."
+        }
+      ],
+      "difficulty": 3,
+      "points": 0.25
+    },
+    {
+      "id": "0e6076c4-1809-4679-839d-5a2d8df07065",
+      "node_id": "863ca526-945a-4f45-a817-2319069d60e4",
+      "question_type": "single_choice",
+      "content": [
+        {
+          "type": "text",
+          "text": "Các cuộc cách mạng tư sản (giữa thế kỉ XVI đến đầu thế kỉ XX) nổ ra và thắng lợi xuất phát từ tiền đề nào sau đây?"
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Tiền đề về kỹ thuật"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Tiền đề về quân sự"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Tiền đề về văn hóa"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Tiền đề về kinh tế"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "single_choice",
+        "correct_index": 3
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Các cuộc cách mạng tư sản nổ ra và thắng lợi xuất phát từ tiền đề KINH TẾ: sự phát triển của quan hệ sản xuất tư bản chủ nghĩa trong lòng xã hội phong kiến, giai cấp tư sản hình thành và lớn mạnh."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "d27a19d1-61c6-47c0-987c-01ec3cedb78f",
+      "node_id": "28da5dbc-4c5d-4bbc-a296-f8b6cc7d734c",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Trong số các nước được thống kê, Nga là nước có diện tích thuộc địa đứng thứ hai."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": true
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Đúng. Diện tích thuộc địa: Anh 33,5; Nga 17,4; Pháp 10,6; Đức 2,9 (triệu km²). Nga đứng thứ 2 sau Anh."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "597b5684-4b76-4475-99a8-d7e11750394c",
+      "node_id": "28da5dbc-4c5d-4bbc-a296-f8b6cc7d734c",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Pháp có diện tích thuộc địa gấp hơn 5 lần của Đức."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": false
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Sai. Pháp: 10,6 triệu km²; Đức: 2,9 triệu km². 10,6 / 2,9 ≈ 3,65 lần - KHÔNG gấp hơn 5 lần."
+        }
+      ],
+      "difficulty": 3,
+      "points": 0.25
+    },
+    {
+      "id": "7bbfdb5d-e096-46e5-8e91-c32919dc1bfc",
+      "node_id": "28da5dbc-4c5d-4bbc-a296-f8b6cc7d734c",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Anh là nước có hệ thống thuộc địa rộng lớn nhất thế giới."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": true
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Đúng. Anh có diện tích thuộc địa 33,5 triệu km² và dân số thuộc địa 393,5 triệu - lớn nhất trong 4 nước đế quốc được thống kê và trên thế giới lúc bấy giờ."
+        }
+      ],
+      "difficulty": 1,
+      "points": 0.25
+    },
+    {
+      "id": "6b9950a6-c11b-43b5-a805-2f5fee755ce9",
+      "node_id": "28da5dbc-4c5d-4bbc-a296-f8b6cc7d734c",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Diện tích thuộc địa của Anh nhiều hơn cả diện tích thuộc địa của Nga, Pháp, Đức cộng lại."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": true
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Đúng. Anh: 33,5 triệu km². Nga+Pháp+Đức = 17,4+10,6+2,9 = 30,9 triệu km². 33,5 > 30,9, nên diện tích thuộc địa Anh lớn hơn tổng 3 nước kia."
+        }
+      ],
+      "difficulty": 3,
+      "points": 0.25
+    },
+    {
+      "id": "57e2cb12-2a49-4362-96f2-94109f099b01",
+      "node_id": "6827651f-1bc3-49e9-88f7-a4217a20e74d",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Cuối thế kỉ XIX đầu thế kỉ XX, các nước tư bản chủ nghĩa chuyển sang giai đoạn đế quốc chủ nghĩa."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": true
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Đúng. Đây là nhận định chính xác về thời kỳ hình thành đế quốc chủ nghĩa (từ cuối XIX - đầu XX)."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "3a5d2fba-630f-475c-9204-555c8ceda71b",
+      "node_id": "6827651f-1bc3-49e9-88f7-a4217a20e74d",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Các nước đế quốc xâm lược thuộc địa bằng nhiều phương thức khác nhau."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": true
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Đúng. Các phương thức: quân sự (chiến tranh, cường ép), chính trị (bảo hộ, hiệp định bất bình đẳng), kinh tế (đầu tư, vay nợ, kiểm soát tài nguyên), văn hóa (tôn giáo, giáo dục)..."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "ac5a154d-e8cf-4102-9e59-62e02c6dfdd2",
+      "node_id": "6827651f-1bc3-49e9-88f7-a4217a20e74d",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Chủ nghĩa đế quốc ra đời gắn liền với chính sách mở rộng và duy trì quyền kiểm soát hoặc ảnh hưởng đối với các quốc gia hay dân tộc yếu hơn ở châu Âu và châu Mỹ."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": false
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Sai. Đế quốc chủ nghĩa xâm lược chủ yếu ở CHÂU Á, CHÂU PHI, CHÂU MỸ LATINH - các quốc gia dân tộc yếu hơn ở các lục địa này, KHÔNG phải ở châu Âu và châu Mỹ (chính là nơi các nước đế quốc nằm)."
+        }
+      ],
+      "difficulty": 3,
+      "points": 0.25
+    },
+    {
+      "id": "bc426c64-fcc2-4041-ac66-744659c48430",
+      "node_id": "6827651f-1bc3-49e9-88f7-a4217a20e74d",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Sử dụng sức mạnh quân sự là phương thức xâm lược thuộc địa chủ yếu của các nước tư bản châu Âu."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": true
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Đúng. Vũ lực quân sự (chiến tranh xâm lược, cường ép ký hiệp ước...) là phương thức chủ yếu và trực tiếp nhất để thiết lập quyền cai trị thuộc địa."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "602bfd71-7503-4fb9-adf7-8fb13cbacc4c",
+      "node_id": "c996fde0-5cf7-4357-af52-9f8a8ed61daa",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Chủ nghĩa tư bản hiện đại có ưu thế trong việc sử dụng những thành tựu của cách mạng khoa học - kỹ thuật."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": true
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Đúng. CNTC hiện đại dẫn đầu về khoa học - công nghệ, áp dụng Cách mạng công nghiệp 4.0 vào sản xuất, tạo ưu thế cạnh tranh lớn."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "36e66e21-3972-4d64-a30e-aefc5579e52b",
+      "node_id": "c996fde0-5cf7-4357-af52-9f8a8ed61daa",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Chủ nghĩa tư bản hiện đại không có bề dày kinh nghiệm và phương pháp quản lý kinh tế."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": false
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Sai. CNTC hiện đại CÓ bề dày kinh nghiệm và phương pháp quản lý kinh tế, có nền tảng pháp chế hoàn chỉnh - đây là một trong những tiềm năng/tự biến của nó."
+        }
+      ],
+      "difficulty": 2,
+      "points": 0.25
+    },
+    {
+      "id": "abd4eb34-1ec4-4d52-bda1-38994ca03138",
+      "node_id": "c996fde0-5cf7-4357-af52-9f8a8ed61daa",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Chủ nghĩa tư bản hiện đại có khả năng tự điều chỉnh để tồn tại và phát triển."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": true
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Đúng. Khả năng tự điều chỉnh (thông qua chính sách kinh tế, xã hội, cải cách...) là đặc điểm giúp CNTC hiện đại tồn tại và phát triển qua nhiều khủng hoảng."
+        }
+      ],
+      "difficulty": 3,
+      "points": 0.25
+    },
+    {
+      "id": "8614e521-d1ea-4a2a-84ae-cf862e644dc1",
+      "node_id": "c996fde0-5cf7-4357-af52-9f8a8ed61daa",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Trong tương lai, các nước tư bản phát triển trở thành trung tâm kinh tế, tài chính thế giới."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": true
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Đúng. Xu hướng toàn cầu hóa và vị thế của các nước tư bản phát triển (G7, OECD...) khiến chúng tiếp tục là trung tâm kinh tế, tài chính, công nghệ toàn cầu."
+        }
+      ],
+      "difficulty": 3,
+      "points": 0.25
+    },
+    {
+      "id": "c251ab84-641c-42a5-81bb-b886dad1a84e",
+      "node_id": "2fc73c86-1597-44e0-816b-7c1c43ea4073",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Hình ảnh con mãng xà khổng lồ là biểu tượng quyền lực của các tổ chức độc quyền Mỹ."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": true
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Đúng. Con mãng xà (boa/rắn hùm) trên người có chữ 'monopoly' (độc quyền) là hình ảnh ẩn dụ cho quyền lực to lớn, đáng sợ của các trust/tổ chức độc quyền."
+        }
+      ],
+      "difficulty": 3,
+      "points": 0.25
+    },
+    {
+      "id": "796f4abc-3e20-4aaa-88f9-2598f8869e5f",
+      "node_id": "2fc73c86-1597-44e0-816b-7c1c43ea4073",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Nữ thần Tự do đại diện người dân, tinh thần Mỹ nắm quyền lực tòa nhà quốc hội Mỹ."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": false
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Sai. Bức tranh miêu tả con mãng xà quấn vào NHÀ TRẮNG (White House - Tổng thống), không phải Quốc hội. Không có Nữ thần Tự do trong mô tả này."
+        }
+      ],
+      "difficulty": 3,
+      "points": 0.25
+    },
+    {
+      "id": "f2bb5f6b-a0a0-4b91-a4e3-cbe9ff41aaec",
+      "node_id": "2fc73c86-1597-44e0-816b-7c1c43ea4073",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Các tổ chức độc quyền Mỹ cấu kết chặt chẽ và chi phối nhà nước tư sản."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": true
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Đúng. Đây chính là nội dung cốt lõi của bức tranh biếm họa: độc quyền kinh tế (mãng xà) quấn chặt vào quyền lực chính trị (Nhà Trắng), thể hiện sự cấu kết độc quyền - nhà nước."
+        }
+      ],
+      "difficulty": 3,
+      "points": 0.25
+    },
+    {
+      "id": "a0db4af4-e81c-4ac6-8120-764aff905390",
+      "node_id": "2fc73c86-1597-44e0-816b-7c1c43ea4073",
+      "question_type": "true_false",
+      "content": [
+        {
+          "type": "text",
+          "text": "Tổ chức độc quyền không thể chi phối đến nhà nước và nhân dân Mỹ."
+        }
+      ],
+      "options": [
+        [
+          {
+            "type": "text",
+            "text": "Đúng"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Sai"
+          }
+        ]
+      ],
+      "answer_schema": {
+        "type": "true_false",
+        "correct_value": false
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Sai. Ngược lại, bức tranh phản ánh thực tế tổ chức độc quyền ĐÃ chi phối được nhà nước (quấn Nhà Trắng) và đe dọa nhân dân (há miệng nuốt chửng)."
+        }
+      ],
+      "difficulty": 3,
+      "points": 0.25
+    },
+    {
+      "id": "2c9347da-05ff-4c06-a735-9782109b8e91",
+      "node_id": "863ca526-945a-4f45-a817-2319069d60e4",
+      "question_type": "essay",
+      "content": [
+        {
+          "type": "text",
+          "text": "Trình bày tiền đề xã hội của các cuộc cách mạng tư sản (2 điểm)"
+        }
+      ],
+      "options": [],
+      "answer_schema": {
+        "type": "essay",
+        "rubric": "Tiền đề xã hội: (1) Giai cấp tư sản hình thành, lớn mạnh về kinh tế, yêu cầu quyền lực chính trị (0.5đ). (2) Giai cấp công nhân ra đời, trở thành lực lượng cơ bản của cách mạng (0.5đ). (3) Mâu thuẫn cơ bản: QSX TBCN mọc nở trong lòng XHCN phong kiến bị kìm hãm bởi quan hệ sản xuất phong kiến (1đ)."
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Tiền đề xã hội: (1) Giai cấp tư sản hình thành, lớn mạnh về kinh tế, yêu cầu quyền lực chính trị. (2) Giai cấp công nhân ra đời, trở thành lực lượng cơ bản của cách mạng. (3) Mâu thuẫn cơ bản: QSX TBCN mọc nở trong lòng XHCN phong kiến bị kìm hãm bởi quan hệ sản xuất phong kiến."
+        }
+      ],
+      "difficulty": 4,
+      "points": 2.0
+    },
+    {
+      "id": "b65c65da-2d8e-4921-9647-d136913335fd",
+      "node_id": "1c213e73-d559-4c81-bcf3-25596d512f87",
+      "question_type": "essay",
+      "content": [
+        {
+          "type": "text",
+          "text": "Triết học Ánh sáng đã tác động như thế nào đến sự bùng nổ của cách mạng tư sản Pháp? (1 điểm)"
+        }
+      ],
+      "options": [],
+      "answer_schema": {
+        "type": "essay",
+        "rubric": "Triết học Ánh sáng (Voltaire, Rousseau, Montesquieu...): (1) Phê phán, bác bỏ tư tưởng thần quyền vua quyền, chế độ phong kiến (0.3đ). (2) Tuyên truyền tự do, bình đẳng, nhân quyền, phân quyền ba bộ (0.4đ). (3) Chuẩn bị điều kiện tư tưởng, lý luận cho Cách mạng Pháp bùng nổ năm 1789 (0.3đ)."
+      },
+      "explanation": [
+        {
+          "type": "text",
+          "text": "Triết học Ánh sáng (Voltaire, Rousseau, Montesquieu...): (1) Phê phán, bác bỏ tư tưởng thần quyền vua quyền, chế độ phong kiến. (2) Tuyên truyền tự do, bình đẳng, nhân quyền, phân quyền ba bộ. (3) Chuẩn bị điều kiện tư tưởng, lý luận cho Cách mạng Pháp bùng nổ năm 1789."
+        }
+      ],
+      "difficulty": 4,
+      "points": 1.0
+    }
+  ]
+}

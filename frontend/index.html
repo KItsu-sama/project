@@ -2,8 +2,13 @@
 <html lang="vi" data-theme="light">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f5f0">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1c1c24">
     <title>History Quiz - Thử Thách Kiến Thức Lịch Sử 11</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@400;600;700&subset=vietnamese&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -36,29 +41,41 @@
 
                 <div class="settings-grid">
                     <div class="setting-group">
-                        <label for="partSelect">Phần thi</label>
-                        <select id="partSelect">
-                            <option value="all">Tất cả các phần (18 câu)</option>
-                            <option value="part1">Phần I: Trắc nghiệm (12 câu)</option>
-                            <option value="part2">Phần II: Đúng/Sai (16 ý)</option>
-                            <option value="part3">Phần III: Tự luận (2 câu)</option>
-                        </select>
+                        <label class="setting-label" for="partSelect">Phần thi</label>
+                        <div class="custom-select" id="partSelect" data-value="all">
+                            <button type="button" class="select-trigger" aria-expanded="false">
+                                <span class="select-value">Tất cả các phần (16 câu)</span>
+                                <svg class="select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                            </button>
+                            <div class="select-list">
+                                <button type="button" class="select-option selected" data-value="all">Tất cả các phần (16 câu)</button>
+                                <button type="button" class="select-option" data-value="part1">Phần I: Trắc nghiệm (12 câu)</button>
+                                <button type="button" class="select-option" data-value="part2">Phần II: Đúng/Sai</button>
+                                <button type="button" class="select-option" data-value="part3">Phần III: Tự luận (2 câu)</button>
+                            </div>
+                        </div>
                     </div>
                     <div class="setting-group">
-                        <label for="timerSelect">Thời gian làm bài</label>
-                        <select id="timerSelect">
-                            <option value="0">Tắt</option>
-                            <option value="2700">45 phút (chuẩn đề thi)</option>
-                        </select>
+                        <label class="setting-label" for="timerSelect">Thời gian làm bài</label>
+                        <div class="custom-select" id="timerSelect" data-value="0">
+                            <button type="button" class="select-trigger" aria-expanded="false">
+                                <span class="select-value">Tắt</span>
+                                <svg class="select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                            </button>
+                            <div class="select-list">
+                                <button type="button" class="select-option selected" data-value="0">Tắt</button>
+                                <button type="button" class="select-option" data-value="2700">45 phút (chuẩn đề thi)</button>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
                 <div class="start-info">
                     <p><strong>Nguồn:</strong> Đề kiểm tra giữa kì I - Môn Lịch Sử 11 - Trường THPT Nam Hà</p>
                     <p>Phần I: Trắc nghiệm 12 câu (3,0 Điểm) - Chủ nghĩa tư bản, Cách mạng tư sản, Đế quốc chủ nghĩa</p>
-                    <p>Phần II: Đúng/Sai 4 câu × 4 ý = 16 ý (4,0 Điểm) - Thuộc địa, An ninh, Khu vực hóa, Kinh tế tri thức</p>
+                    <p>Phần II: Các nhận xét - 2 câu × 4 dòng - Chọn đúng/sa i cho mỗi dòng trong bảng</p>
                     <p>Phần III: Tự luận 2 câu (3,0 Điểm) - Tiền đề xã hội cách mạng, Triết học Ánh sáng</p>
-                    <p><em>Chọn "Tất cả các phần" để làm liên tiếp 18 đơn vị câu hỏi theo thứ tự Phần I → II → III</em></p>
+                    <p><em>Chọn "Tất cả các phần" để làm liên tiếp theo thứ tự Phần I → II → III</em></p>
                 </div>
 
                 <button class="btn btn-primary btn-large" id="startBtn">Bắt Đầu Bài Kiểm Tra</button>
@@ -67,6 +84,12 @@
 
         <!-- Quiz Screen -->
         <div class="screen quiz-screen" id="quizScreen" hidden>
+            <button class="btn btn-secondary" id="backBtn" type="button" aria-label="Trở về trang chủ" title="Trở về trang chủ">
+                <svg class="icon-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+            </button>
             <header class="quiz-header">
                 <div class="progress-container">
                     <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
@@ -153,6 +176,10 @@
                 </div>
             </div>
         </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <span id="toastText"></span>
     </div>
 
     <script src="script.js"></script>

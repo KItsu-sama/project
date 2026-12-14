@@ -1,0 +1,299 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Test Gen Question Bank Schema (mô hình mới)",
+  "description": "Định nghĩa các entity theo mô hình mới. Mỗi file dữ liệu (ví dụ data/taxonomy.json) là một array, validate mỗi item với definition tương ứng. Các design chưa chốt (nhiều đáp án, đáp án phụ thuộc vị trí, materialized path) được ghi chú ở PROJECT.md.",
+  "definitions": {
+    "content_block": {
+      "type": "object",
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["type", "text"],
+          "properties": {
+            "type": { "const": "text" },
+            "text": { "type": "string" }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["type", "asset_id"],
+          "properties": {
+            "type": { "const": "image" },
+            "asset_id": { "type": "string" }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["type", "latex"],
+          "properties": {
+            "type": { "const": "math" },
+            "latex": { "type": "string" }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["type"],
+          "properties": {
+            "type": { "const": "table" },
+            "data": { "type": "object" }
+          }
+        }
+      ]
+    },
+    "rich_content": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/content_block" },
+      "minItems": 1
+    },
+    "taxonomy_node": {
+      "type": "object",
+      "required": ["id", "parent_id", "name"],
+      "properties": {
+        "id": { "type": "string" },
+        "parent_id": { "type": ["string", "null"] },
+        "name": { "type": "string", "maxLength": 120 },
+        "level": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "question_group": {
+      "type": "object",
+      "required": ["id", "type", "title", "content"],
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "type": "string" },
+        "title": { "type": "string" },
+        "content": { "$ref": "#/definitions/rich_content" },
+        "question_ids": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "question": {
+      "type": "object",
+      "required": ["id", "node_id", "curriculum", "cognitive_level", "question_type", "difficulty", "status", "version"],
+      "properties": {
+        "id": { "type": "string" },
+        "group_id": { "type": ["string", "null"] },
+        "node_id": { "type": "string" },
+        "curriculum": { "type": "string" },
+        "cognitive_level": {
+          "type": "string",
+          "enum": ["recall", "understanding", "apply", "analyze", "evaluate", "create"]
+        },
+        "question_type": {
+          "type": "string",
+          "enum": ["single_choice", "multiple_choice", "short_answer", "true_false", "essay"]
+        },
+        "difficulty": { "type": "number" },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "private", "approved", "flagged", "retired"]
+        },
+        "version": { "type": "integer", "minimum": 1 },
+        "source_id": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "single_choice_answer": {
+      "type": "object",
+      "required": ["question", "wrongoptions", "correctAnswer", "selection"],
+      "properties": {
+        "question": { "type": "string" },
+        "wrongoptions": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "correctAnswer": { "type": "string" },
+        "selection": {
+          "type": "object",
+          "required": ["wrong_count"],
+          "properties": {
+            "wrong_count": { "type": "integer", "minimum": 0 }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "true_false_answer": {
+      "type": "object",
+      "required": ["correct_value"],
+      "properties": {
+        "correct_value": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "short_answer_answer": {
+      "type": "object",
+      "required": ["accepted_answers"],
+      "properties": {
+        "accepted_answers": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "essay_answer": {
+      "type": "object",
+      "required": ["rubric"],
+      "properties": {
+        "rubric": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "question_version": {
+      "type": "object",
+      "required": ["question_id", "version", "status", "content", "answer", "created_at"],
+      "properties": {
+        "question_id": { "type": "string" },
+        "version": { "type": "integer", "minimum": 1 },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "approved", "flagged", "retired"]
+        },
+        "content": { "$ref": "#/definitions/rich_content" },
+        "answer": {
+          "oneOf": [
+            { "$ref": "#/definitions/single_choice_answer" },
+            { "$ref": "#/definitions/true_false_answer" },
+            { "$ref": "#/definitions/short_answer_answer" },
+            { "$ref": "#/definitions/essay_answer" }
+          ]
+        },
+        "created_at": { "type": "string", "format": "date-time" }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": ["id", "name", "kind", "year", "license", "original_file_ref"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "kind": {
+          "type": "string",
+          "enum": ["exam", "textbook", "teacher_handout", "other"]
+        },
+        "exam_code": { "type": ["string", "null"] },
+        "year": { "type": "integer", "minimum": 1900, "maximum": 2100 },
+        "license": { "type": "string" },
+        "original_file_ref": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["question_id", "source_id", "status", "contributor_id", "created_at"],
+      "properties": {
+        "question_id": { "type": "string" },
+        "source_id": { "type": "string" },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "private", "approved", "flagged", "retired"]
+        },
+        "contributor_id": { "type": "string" },
+        "created_at": { "type": "string", "format": "date-time" },
+        "reviewed_at": { "type": ["string", "null"], "format": "date-time" }
+      },
+      "additionalProperties": false
+    },
+    "report": {
+      "type": "object",
+      "required": ["id", "question_id", "reporter_id", "reason", "note", "created_at", "status"],
+      "properties": {
+        "id": { "type": "string" },
+        "question_id": { "type": "string" },
+        "reporter_id": { "type": "string" },
+        "reason": {
+          "type": "string",
+          "enum": ["wrong_question", "wrong_answer", "ocr_error", "missing_media", "duplicate", "inappropriate", "other"]
+        },
+        "note": { "type": "string", "minLength": 1 },
+        "created_at": { "type": "string", "format": "date-time" },
+        "status": {
+          "type": "string",
+          "enum": ["open", "resolved", "dismissed"]
+        },
+        "resolved_by": { "type": ["string", "null"] }
+      },
+      "additionalProperties": false
+    },
+    "attempt": {
+      "type": "object",
+      "required": ["id", "student_id", "question_id", "is_correct", "time_ms"],
+      "properties": {
+        "id": { "type": "string" },
+        "student_id": { "type": "string" },
+        "question_id": { "type": "string" },
+        "answer": { "type": ["string", "integer", "array", "boolean"] },
+        "is_correct": { "type": "boolean" },
+        "time_ms": { "type": "integer", "minimum": 0 },
+        "exam_id": { "type": ["string", "null"] },
+        "excluded": { "type": "boolean", "default": false }
+      },
+      "additionalProperties": false
+    },
+    "generated_exam": {
+      "type": "object",
+      "required": ["id", "blueprint", "seed", "question_ids", "generated_at"],
+      "properties": {
+        "id": { "type": "string" },
+        "blueprint": { "type": "object" },
+        "seed": { "type": "integer" },
+        "question_ids": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "generated_at": { "type": "string", "format": "date-time" },
+        "snapshot": { "type": "object" }
+      },
+      "additionalProperties": false
+    },
+    "curriculum": {
+      "type": "object",
+      "required": ["id", "name"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "version": { "type": "integer", "minimum": 1 }
+      },
+      "additionalProperties": false
+    },
+    "textbook": {
+      "type": "object",
+      "required": ["id", "title"],
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "subject": { "type": "string" },
+        "grade": { "type": "string" },
+        "publisher": { "type": "string" },
+        "edition": { "type": "string" },
+        "curriculum": { "type": ["string", "null"] }
+      },
+      "additionalProperties": false
+    },
+    "textbook_unit": {
+      "type": "object",
+      "required": ["id", "textbook_id", "name"],
+      "properties": {
+        "id": { "type": "string" },
+        "textbook_id": { "type": "string" },
+        "name": { "type": "string" },
+        "order": { "type": "integer" }
+      },
+      "additionalProperties": false
+    },
+    "exam_blueprint": {
+      "type": "object",
+      "description": "Quy tắc sinh đề; cấu trúc chi tiết chưa chốt, tham khảo PROJECT.md mục 'Snapshot đề sinh' và PLAN.md mục 4.4.",
+      "additionalProperties": true
+    }
+  }
+}

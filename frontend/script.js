@@ -192,160 +192,6 @@ const PART_I_QUESTIONS = [
     }
 ];
 
-// Phần II: ĐÚNG/SAI (16 ý - 4 câu × 4 mục a,b,c,d của tài liệu)
-const PART_II_QUESTIONS = [
-    // Câu 1: Bảng dữ liệu nước đế quốc và thuộc địa năm 1914 (4 mục)
-    {
-        id: "II-1a",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Trong số các nước được thống kê, Nga là nước có diện tích thuộc địa đứng thứ hai.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 0,
-        explanation: "Đúng. Diện tích thuộc địa: Anh 33,5; Nga 17,4; Pháp 10,6; Đức 2,9 (triệu km²). Nga đứng thứ 2 sau Anh."
-    },
-    {
-        id: "II-1b",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Pháp có diện tích thuộc địa gấp hơn 5 lần của Đức.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 1,
-        explanation: "Sai. Pháp: 10,6 triệu km²; Đức: 2,9 triệu km². 10,6 / 2,9 ≈ 3,65 lần - KHÔNG gấp hơn 5 lần."
-    },
-    {
-        id: "II-1c",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Anh là nước có hệ thống thuộc địa rộng lớn nhất thế giới.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 0,
-        explanation: "Đúng. Anh có diện tích thuộc địa 33,5 triệu km² và dân số thuộc địa 393,5 triệu - lớn nhất trong 4 nước đế quốc được thống kê và trên thế giới lúc bấy giờ."
-    },
-    {
-        id: "II-1d",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Diện tích thuộc địa của Anh nhiều hơn cả diện tích thuộc địa của Nga, Pháp, Đức cộng lại.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 0,
-        explanation: "Đúng. Anh: 33,5 triệu km². Nga+Pháp+Đức = 17,4+10,6+2,9 = 30,9 triệu km². 33,5 > 30,9, nên diện tích thuộc địa Anh lớn hơn tổng 3 nước kia."
-    },
-
-    // Câu 2: Đoạn tư liệu về đế quốc chủ nghĩa (4 mục)
-    {
-        id: "II-2a",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Cuối thế kỉ XIX đầu thế kỉ XX, các nước tư bản chủ nghĩa chuyển sang giai đoạn đế quốc chủ nghĩa.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 0,
-        explanation: "Đúng. Đây là nhận định chính xác về thời kỳ hình thành đế quốc chủ nghĩa (từ cuối XIX - đầu XX)."
-    },
-    {
-        id: "II-2b",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Các nước đế quốc xâm lược thuộc địa bằng nhiều phương thức khác nhau.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 0,
-        explanation: "Đúng. Các phương thức: quân sự (chiến tranh, cưỡng ép), chính trị (bảo hộ, hiệp định bất bình đẳng), kinh tế (đầu tư, vay nợ, kiểm soát tài nguyên), văn hóa (tôn giáo, giáo dục)..."
-    },
-    {
-        id: "II-2c",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Chủ nghĩa đế quốc ra đời gắn liền với chính sách mở rộng và duy trì quyền kiểm soát hoặc ảnh hưởng đối với các quốc gia hay dân tộc yếu hơn ở châu Âu và châu Mỹ.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 1,
-        explanation: "Sai. Đế quốc chủ nghĩa xâm lược chủ yếu ở CHÂU Á, CHÂU PHI, CHÂU MỸ LATINH - các quốc gia dân tộc yếu hơn ở các lục địa này, KHÔNG phải ở châu Âu và châu Mỹ (chính là nơi các nước đế quốc nằm)."
-    },
-    {
-        id: "II-2d",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Sử dụng sức mạnh quân sự là phương thức xâm lược thuộc địa chủ yếu của các nước tư bản châu Âu.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 0,
-        explanation: "Đúng. Vũ lực quân sự (chiến tranh xâm lược, cưỡng ép ký hiệp ước...) là phương thức chủ yếu và trực tiếp nhất để thiết lập quyền cai trị thuộc địa."
-    },
-
-    // Câu 3: Sơ đồ tiềm năng CNTC hiện đại (4 mục)
-    {
-        id: "II-3a",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Chủ nghĩa tư bản hiện đại có ưu thế trong việc sử dụng những thành tựu của cách mạng khoa học - kỹ thuật.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 0,
-        explanation: "Đúng. CNTC hiện đại dẫn đầu về khoa học - công nghệ, áp dụng Cách mạng công nghiệp 4.0 vào sản xuất, tạo ưu thế cạnh tranh lớn."
-    },
-    {
-        id: "II-3b",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Chủ nghĩa tư bản hiện đại không có bề dày kinh nghiệm và phương pháp quản lý kinh tế.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 1,
-        explanation: "Sai. CNTC hiện đại CÓ bề dày kinh nghiệm và phương pháp quản lý kinh tế, có nền tảng pháp chế hoàn chỉnh - đây là một trong những tiềm năng/tự biến của nó."
-    },
-    {
-        id: "II-3c",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Chủ nghĩa tư bản hiện đại có khả năng tự điều chỉnh để tồn tại và phát triển.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 0,
-        explanation: "Đúng. Khả năng tự điều chỉnh (thông qua chính sách kinh tế, xã hội, cải cách...) là đặc điểm giúp CNTC hiện đại tồn tại và phát triển qua nhiều khủng hoảng."
-    },
-    {
-        id: "II-3d",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Trong tương lai, các nước tư bản phát triển trở thành trung tâm kinh tế, tài chính thế giới.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 0,
-        explanation: "Đúng. Xu hướng toàn cầu hóa và vị thế của các nước tư bản phát triển (G7, OECD...) khiến chúng tiếp tục là trung tâm kinh tế, tài chính, công nghệ toàn cầu."
-    },
-
-    // Câu 4: Bức tranh biếm họa "Quyền lực các tổ chức độc quyền ở Mỹ" (4 mục)
-    {
-        id: "II-4a",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Hình ảnh con mãng xà khổng lồ là biểu tượng quyền lực của các tổ chức độc quyền Mỹ.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 0,
-        explanation: "Đúng. Con mãng xà (boa/rắn hùm) trên người có chữ 'monopoly' (độc quyền) là hình ảnh ẩn dụ cho quyền lực to lớn, đáng sợ của các trust/tổ chức độc quyền."
-    },
-    {
-        id: "II-4b",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Nữ thần Tự do đại diện người dân, tinh thần Mỹ nắm quyền lực tòa nhà quốc hội Mỹ.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 1,
-        explanation: "Sai. Bức tranh miêu tả con mãng xà quấn vào NHÀ TRẮNG (White House - Tổng thống), không phải Quốc hội. Không có Nữ thần Tự do trong mô tả này."
-    },
-    {
-        id: "II-4c",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Các tổ chức độc quyền Mỹ cấu kết chặt chẽ và chi phối nhà nước tư sản.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 0,
-        explanation: "Đúng. Đây chính là nội dung cốt lõi của bức tranh biếm họa: độc quyền kinh tế (mãng xà) quấn chặt vào quyền lực chính trị (Nhà Trắng), thể hiện sự cấu kết độc quyền - nhà nước."
-    },
-    {
-        id: "II-4d",
-        part: "part2",
-        partLabel: "Phần II: Đúng/Sai",
-        question: "Tổ chức độc quyền không thể chi phối đến nhà nước và nhân dân Mỹ.",
-        options: ["Đúng", "Sai"],
-        correctAnswer: 1,
-        explanation: "Sai. Ngược lại, bức tranh phản ánh thực tế tổ chức độc quyền ĐÃ chi phối được nhà nước (quấn Nhà Trắng) và đe dọa nhân dân (há miệng nuốt chửng)."
-    }
-];
 
 // Phần III: TỰ LUẬN (2 câu - Câu 1-2 của tài liệu)
 const PART_III_QUESTIONS = [
@@ -379,15 +225,45 @@ const PART_III_QUESTIONS = [
     }
 ];
 
+// Phần ĐÚNG/SAI BẢNG (một câu lớn chứa 4 câu nhỏ, hiển thị dưới dạng bảng 3 cột)
+const PART_TABLE_QUESTIONS = [
+    {
+        id: "T-1",
+        part: "table",
+        partLabel: "Phần Đúng/Sai (Bảng)",
+        type: "table",
+        title: "Câu 1: Xác định tính đúng sai của các nhận xét sau",
+        rows: [
+            { statement: "Nhận xét số 1 về lịch sử", answer: true },
+            { statement: "Nhận xét số 2 về lịch sử", answer: false },
+            { statement: "Nhận xét số 3 về lịch sử", answer: true },
+            { statement: "Nhận xét số 4 về lịch sử", answer: false },
+        ]
+    },
+    {
+        id: "T-2",
+        part: "table",
+        partLabel: "Phần Đúng/Sai (Bảng)",
+        type: "table",
+        title: "Câu 2: Xác định tính đúng sai của các diễn biến sau",
+        rows: [
+            { statement: "Diễn biến số 1 liên quan đến cách mạng", answer: false },
+            { statement: "Diễn biến số 2 liên quan đến đế quốc", answer: true },
+            { statement: "Diễn biến số 3 liên quan đến tư bản", answer: true },
+            { statement: "Diễn biến số 4 liên quan đến phong kiến", answer: false },
+        ]
+    }
+];
+
 // All questions combined for easy access
-const ALL_QUESTIONS = [...PART_I_QUESTIONS, ...PART_II_QUESTIONS, ...PART_III_QUESTIONS];
+const ALL_QUESTIONS = [...PART_I_QUESTIONS, ...PART_TABLE_QUESTIONS, ...PART_III_QUESTIONS];
 
 // Part configuration
 const PARTS = {
     part1: { label: "Phần I: Trắc nghiệm", questions: PART_I_QUESTIONS, count: 12 },
-    part2: { label: "Phần II: Đúng/Sai", questions: PART_II_QUESTIONS, count: 16 },
+    part2: { label: "Phần II: Đúng/Sai", questions: PART_TABLE_QUESTIONS, count: PART_TABLE_QUESTIONS.length },
     part3: { label: "Phần III: Tự luận", questions: PART_III_QUESTIONS, count: 2 },
-    all: { label: "Tất cả", questions: [...PART_I_QUESTIONS, ...PART_II_QUESTIONS, ...PART_III_QUESTIONS], count: 30 }
+    all: { label: "Tất cả", questions: [...PART_I_QUESTIONS, ...PART_TABLE_QUESTIONS, ...PART_III_QUESTIONS], count: 16 }
 };
 
 // ========================================
@@ -427,6 +303,7 @@ const elements = {
     incorrectCount: document.getElementById('incorrectCount'),
     questionCategory: document.getElementById('questionCategory'),
     questionDifficulty: document.getElementById('questionDifficulty'),
+    questionCard: document.querySelector('.question-card'),
     questionText: document.getElementById('questionText'),
     optionsContainer: document.getElementById('optionsContainer'),
     feedback: document.getElementById('feedback'),
@@ -442,7 +319,10 @@ const elements = {
     finalTotal: document.getElementById('finalTotal'),
     reviewList: document.getElementById('reviewList'),
     retryBtn: document.getElementById('retryBtn'),
-    newPartBtn: document.getElementById('newPartBtn')
+    newPartBtn: document.getElementById('newPartBtn'),
+    backBtn: document.getElementById('backBtn'),
+    toast: document.getElementById('toast'),
+    toastText: document.getElementById('toastText')
 };
 
 // ========================================
@@ -463,13 +343,74 @@ function getQuestionsForPart(partKey) {
         // Keep order: Part I → Part II → Part III, shuffle within each part
         return [
             ...shuffleArray([...PART_I_QUESTIONS]),
-            ...shuffleArray([...PART_II_QUESTIONS]),
+            ...shuffleArray([...PART_TABLE_QUESTIONS]),
             ...shuffleArray([...PART_III_QUESTIONS])
         ];
     }
     const partQuestions = PARTS[partKey].questions;
     // Shuffle questions for variety
     return shuffleArray([...partQuestions]);
+}
+
+// Cubic-bezier ease-out mirroring --ease-out (0.23, 1, 0.32, 1)
+function cubicBezier(x1, y1, x2, y2) {
+    const cx = 3 * x1;
+    const bx = 3 * (x2 - x1) - cx;
+    const ax = 1 - cx - bx;
+    const cy = 3 * y1;
+    const by = 3 * (y2 - y1) - cy;
+    const ay = 1 - cy - by;
+
+    function sampleCurveDerivativeX(t) {
+        return (3 * ax * t + 2 * bx) * t + cx;
+    }
+    function sampleCurveX(t) {
+        return (ax * t + bx) * t * t + cx * t;
+    }
+    function sampleCurveY(t) {
+        return (ay * t + by) * t * t + cy * t;
+    }
+    function solveCurveX(x) {
+        let t0 = 0;
+        let t1 = 1;
+        let t2 = x;
+        let x2;
+        let d2;
+        while (t0 < t1) {
+            x2 = sampleCurveX(t2) - x;
+            if (Math.abs(x2) < 1e-3) return t2;
+            d2 = sampleCurveDerivativeX(t2);
+            if (Math.abs(d2) < 1e-6) break;
+            t2 -= x2 / d2;
+            if (t2 < t0 || t2 > t1) break;
+        }
+        while (t0 < t1) {
+            t2 = (t0 + t1) * 0.5;
+            x2 = sampleCurveX(t2) - x;
+            if (Math.abs(x2) < 1e-3) return t2;
+            if (x2 > 0) t1 = t2; else t0 = t2;
+        }
+        return t2;
+    }
+    return t => sampleCurveY(solveCurveX(t));
+}
+
+const easeOut = cubicBezier(0.23, 1, 0.32, 1);
+
+/**
+ * Animate a text count-up from `from` to `to` over `duration` ms.
+ * `formatter` turns the number into the rendered text (e.g. v => v + '%').
+ */
+function countUp(element, from, to, duration = 300, formatter = String) {
+    const start = performance.now();
+    function tick(now) {
+        let t = (now - start) / duration;
+        if (t > 1) t = 1;
+        const value = Math.round(from + (to - from) * easeOut(t));
+        element.textContent = formatter(value);
+        if (t < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
 }
 
 // ========================================
@@ -566,14 +507,38 @@ function handleTimerExpiry() {
     }, 1500);
 }
 
-function showScreen(screen) {
-    [elements.startScreen, elements.quizScreen, elements.resultsScreen].forEach(s => s.setAttribute('hidden', ''));
-    screen.removeAttribute('hidden');
+function showScreen(screen, onComplete) {
+    const current = document.querySelector('.screen:not([hidden])');
+    if (current && current !== screen) {
+        current.classList.add('screen-exit');
+        current.addEventListener('transitionend', function onExitEnd() {
+            current.removeEventListener('transitionend', onExitEnd);
+            current.setAttribute('hidden', '');
+            current.classList.remove('screen-exit');
+            enterScreen();
+        }, { once: true });
+        return;
+    }
+    enterScreen();
+
+    function enterScreen() {
+        screen.removeAttribute('hidden');
+        screen.classList.add('screen-enter');
+        // Force reflow then kick into active state
+        requestAnimationFrame(() => {
+            screen.classList.add('screen-enter-active');
+            screen.addEventListener('transitionend', function onEnterEnd() {
+                screen.removeEventListener('transitionend', onEnterEnd);
+                screen.classList.remove('screen-enter', 'screen-enter-active');
+            }, { once: true });
+        });
+        if (onComplete) onComplete();
+    }
 }
 
 function updateProgress() {
     const progress = ((state.currentIndex) / state.questions.length) * 100;
-    elements.progressFill.style.width = `${progress}%`;
+    elements.progressFill.style.transform = 'scaleX(' + progress / 100 + ')';
     elements.progressText.textContent = `Câu ${state.currentIndex} của ${state.questions.length}`;
     elements.correctCount.textContent = `✓ ${state.score.correct}`;
     elements.incorrectCount.textContent = `✗ ${state.score.incorrect}`;
@@ -587,7 +552,23 @@ function renderQuestion() {
     elements.questionDifficulty.textContent = '';
     elements.questionDifficulty.style.background = 'transparent';
 
-    elements.questionText.textContent = q.question;
+    // Crossfade the whole question content on change
+    elements.questionCard.classList.add('question-switching');
+
+    requestAnimationFrame(() => {
+        elements.questionText.textContent = q.type === 'table' ? q.title : q.question;
+
+        // Hide feedback and reset buttons
+        elements.feedback.setAttribute('hidden', '');
+        elements.submitBtn.removeAttribute('hidden');
+        elements.nextBtn.setAttribute('hidden', '');
+
+    if (q.type === 'table') {
+        renderTableQuestion(q);
+        elements.submitBtn.disabled = !tableAnswersComplete();
+        elements.questionCard.classList.remove('question-switching');
+        return;
+    }
 
     // Shuffle options
     const optionIndices = shuffleArray(q.options.map((_, i) => i));
@@ -610,11 +591,73 @@ function renderQuestion() {
         elements.optionsContainer.appendChild(optionEl);
     });
 
-    // Hide feedback and reset buttons
-    elements.feedback.setAttribute('hidden', '');
-    elements.submitBtn.removeAttribute('hidden');
-    elements.nextBtn.setAttribute('hidden', '');
     elements.submitBtn.disabled = true;
+    elements.questionCard.classList.remove('question-switching');
+    });
+}
+
+function renderTableQuestion(q) {
+    elements.optionsContainer.innerHTML = '';
+    const table = document.createElement('table');
+    table.className = 'table-quiz';
+    table.innerHTML = `
+        <thead>
+            <tr>
+                <th style="text-align:left">Nội dung</th>
+                <th style="text-align:center">Đúng</th>
+                <th style="text-align:center">Sai</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    `;
+    const tbody = table.querySelector('tbody');
+    q.rows.forEach((row, ri) => {
+        const tr = document.createElement('tr');
+        const tdContent = document.createElement('td');
+        tdContent.textContent = (ri + 1) + ". " + row.statement;
+        const tdTrue = document.createElement('td');
+        tdTrue.style.textAlign = 'center';
+        const tdFalse = document.createElement('td');
+        tdFalse.style.textAlign = 'center';
+        const inputTrue = document.createElement('input');
+        inputTrue.type = 'radio';
+        inputTrue.name = 'table-' + q.id + '-' + ri;
+        inputTrue.value = 'true';
+        inputTrue.dataset.row = ri;
+        inputTrue.className = 'table-input';
+        inputTrue.addEventListener('change', () => { elements.submitBtn.disabled = !tableAnswersComplete(); });
+        const inputFalse = document.createElement('input');
+        inputFalse.type = 'radio';
+        inputFalse.name = 'table-' + q.id + '-' + ri;
+        inputFalse.value = 'false';
+        inputFalse.dataset.row = ri;
+        inputFalse.className = 'table-input';
+        inputFalse.addEventListener('change', () => { elements.submitBtn.disabled = !tableAnswersComplete(); });
+        tdTrue.appendChild(inputTrue);
+        tdFalse.appendChild(inputFalse);
+        tr.appendChild(tdContent);
+        tr.appendChild(tdTrue);
+        tr.appendChild(tdFalse);
+        tbody.appendChild(tr);
+    });
+    elements.optionsContainer.appendChild(table);
+}
+
+function tableAnswersComplete() {
+    const inputs = document.querySelectorAll('.table-input');
+    const answered = new Set();
+    inputs.forEach(inp => { if (inp.checked) answered.add(inp.dataset.row); });
+    const q = state.questions[state.currentIndex];
+    return q && answered.size === q.rows.length;
+}
+
+function getTableUserAnswers() {
+    const q = state.questions[state.currentIndex];
+    const answers = {};
+    document.querySelectorAll('.table-input').forEach(inp => {
+        if (inp.checked) answers[inp.dataset.row] = inp.value === 'true';
+    });
+    return { q, answers };
 }
 
 function selectOption(optionEl) {
@@ -625,13 +668,60 @@ function selectOption(optionEl) {
     optionEl.classList.add('selected');
     optionEl.querySelector('.option-input').checked = true;
     elements.submitBtn.disabled = false;
+
+    // Letter pop micro-feedback on select
+    const letter = optionEl.querySelector('.option-letter');
+    if (letter) {
+        letter.classList.add('pop');
+        setTimeout(() => letter.classList.remove('pop'), 140);
+    }
 }
 
 function checkAnswer() {
+    const q = state.questions[state.currentIndex];
+    elements.submitBtn.setAttribute('aria-busy', 'true');
+
+    // Table Đúng/Sa i question type
+    if (q.type === 'table') {
+        const { answers } = getTableUserAnswers();
+        let answeredRows = 0;
+        const rows = elements.optionsContainer.querySelectorAll('tbody tr');
+        q.rows.forEach((row, ri) => {
+            const tr = rows[ri];
+            if (!tr) return;
+            const userVal = answers[ri];
+            if (userVal === undefined) return;
+            answeredRows++;
+            const isCorrect = userVal === row.answer;
+            tr.classList.add(isCorrect ? 'correct' : 'incorrect');
+            const cell = tr.children[userVal ? 1 : 2];
+            if (cell) cell.classList.add(isCorrect ? 'correct' : 'incorrect');
+        });
+        if (answeredRows < q.rows.length) return;
+
+        const correctCount = Object.values(answers).filter((v, ri) => v === q.rows[ri].answer).length;
+        state.score.correct += correctCount;
+        state.score.incorrect += (q.rows.length - correctCount);
+        showFeedback(correctCount > 0, q.explanation || `Bạn đúng ${correctCount}/${q.rows.length} nhận xét.`);
+
+        state.answers[state.currentIndex] = {
+            question: q,
+            userAnswer: answers,
+            correctAnswer: q.rows.map(r => r.answer),
+            isCorrect: correctCount === q.rows.length,
+            correctCount,
+            totalRows: q.rows.length
+        };
+
+        elements.submitBtn.setAttribute('hidden', '');
+        elements.nextBtn.removeAttribute('hidden');
+        updateProgress();
+        elements.submitBtn.removeAttribute('aria-busy');
+        return;
+    }
+
     const selected = document.querySelector('.option.selected');
     if (!selected) return;
-
-    const q = state.questions[state.currentIndex];
     const userAnswer = parseInt(selected.dataset.originalIndex);
     const isCorrect = userAnswer === q.correctAnswer;
 
@@ -639,9 +729,12 @@ function checkAnswer() {
     document.querySelectorAll('.option').forEach(el => {
         el.classList.add('disabled');
         const origIdx = parseInt(el.dataset.originalIndex);
-        if (origIdx === q.correctAnswer) {
+        const isCorrectAns = origIdx === q.correctAnswer;
+        const isUserWrong = origIdx === userAnswer && !isCorrect;
+
+        if (isCorrectAns) {
             el.classList.add('correct');
-        } else if (origIdx === userAnswer && !isCorrect) {
+        } else if (isUserWrong) {
             el.classList.add('incorrect');
         }
     });
@@ -665,6 +758,7 @@ function checkAnswer() {
     elements.submitBtn.setAttribute('hidden', '');
     elements.nextBtn.removeAttribute('hidden');
     updateProgress();
+    elements.submitBtn.removeAttribute('aria-busy');
 }
 
 function showFeedback(correct, explanation) {
@@ -673,6 +767,21 @@ function showFeedback(correct, explanation) {
     elements.feedbackIcon.textContent = correct ? '✓' : '✗';
     elements.feedbackText.textContent = correct ? 'Đúng!' : 'Sai!';
     elements.feedbackExplanation.textContent = explanation;
+
+    // Reset then apply the show class so the entrance transition plays every time
+    elements.feedback.classList.remove('show');
+    requestAnimationFrame(() => {
+        elements.feedback.classList.add('show');
+    });
+}
+
+function showToast(message, kind = 'info') {
+    elements.toastText.textContent = message;
+    elements.toast.className = 'toast show ' + kind;
+    clearTimeout(window.toastTimer);
+    window.toastTimer = setTimeout(() => {
+        elements.toast.className = 'toast';
+    }, 4000);
 }
 
 function nextQuestion() {
@@ -690,17 +799,27 @@ function showResults() {
     const total = state.questions.length;
     const percentage = Math.round((state.score.correct / total) * 100);
 
-    elements.scorePercentage.textContent = `${percentage}%`;
-    elements.finalCorrect.textContent = state.score.correct;
-    elements.finalIncorrect.textContent = state.score.incorrect;
-    elements.finalTotal.textContent = total;
+    // Count-up stat values, staggered 60ms apart
+    const statRows = [
+        [elements.finalCorrect, state.score.correct],
+        [elements.finalIncorrect, state.score.incorrect],
+        [elements.finalTotal, total]
+    ];
+    statRows.forEach(([el, value], index) => {
+        setTimeout(() => countUp(el, 0, value, 300), index * 60);
+    });
 
-    // Animate score circle
+    // Set score circle — animate the reveal on results entry
     const circumference = 2 * Math.PI * 70; // r=70
     const offset = circumference - (percentage / 100) * circumference;
     const progressCircle = elements.scoreCircle.querySelector('.progress-circle');
     if (progressCircle) {
-        progressCircle.style.strokeDashoffset = offset;
+        progressCircle.style.strokeDashoffset = circumference; // start: empty
+        elements.scorePercentage.textContent = '0%';
+        requestAnimationFrame(() => {
+            progressCircle.style.strokeDashoffset = offset;
+        });
+        countUp(elements.scorePercentage, 0, percentage, 300, v => v + '%');
     }
 
     // Render review list
@@ -711,32 +830,43 @@ function showResults() {
         const item = document.createElement('div');
         item.className = 'review-item';
 
-        const userOpt = answer.userAnswer >= 0 ? q.options[answer.userAnswer] : 'Chưa trả lời';
-        const correctOpt = q.options[answer.correctAnswer];
+        let userOpt, correctOpt;
+        if (q.type === 'table') {
+            const userRows = Object.entries(answer.userAnswer).map(([ri, v]) => (v ? "Đúng" : "Sai") + " (dòng " + (parseInt(ri) + 1) + ")").join(", ");
+            const correctRows = q.rows.map((r, ri) => (r.answer ? "Đúng" : "Sai") + " (dòng " + (ri + 1) + ")").join(", ");
+            userOpt = userRows || "Chưa trả lời";
+            correctOpt = correctRows;
+        } else {
+            userOpt = answer.userAnswer >= 0 ? q.options[answer.userAnswer] : 'Chưa trả lời';
+            correctOpt = q.options[answer.correctAnswer];
+        }
 
         item.innerHTML = `
             <div class="review-header">
                 <span class="review-number">Câu ${idx + 1}</span>
                 <span class="review-category" style="background: var(--accent-primary-light); color: var(--accent-primary);">${q.partLabel}</span>
             </div>
-            <p class="review-question">${q.question}</p>
+            <p class="review-question">${q.type === 'table' ? q.title : q.question}</p>
             <div class="review-answer">
                 <span class="review-user-answer ${answer.isCorrect ? 'correct' : ''}">Đáp án của bạn: ${userOpt}</span>
                 ${!answer.isCorrect ? `<span class="review-correct-answer">Đáp án đúng: ${correctOpt}</span>` : ''}
+                ${answer.correctCount !== undefined ? `<span class="review-correct-answer">Đúng ${answer.correctCount}/${answer.totalRows} nhận xét</span>` : ''}
             </div>
         `;
         elements.reviewList.appendChild(item);
     });
 
     showScreen(elements.resultsScreen);
+    showToast('Hoàn thành! Bạn đúng ' + state.score.correct + '/' + state.questions.length + ' câu.');
 }
 
 function resetQuiz() {
     // Stop any existing timer
     stopTimer();
+    elements.startBtn.setAttribute('aria-busy', 'true');
 
     // Read timer setting
-    const timerValue = parseInt(elements.timerSelect.value);
+    const timerValue = parseInt(elements.timerSelect.dataset.value);
     state.timerEnabled = timerValue > 0;
     state.timerDuration = timerValue;
     state.timeRemaining = timerValue;
@@ -754,6 +884,7 @@ function resetQuiz() {
     renderQuestion();
     updateProgress();
     showScreen(elements.quizScreen);
+    elements.startBtn.removeAttribute('aria-busy');
 
     // Start timer if enabled
     if (state.timerEnabled) {
@@ -777,10 +908,112 @@ function initTheme() {
 }
 
 function toggleTheme() {
+    const toggle = elements.themeToggle;
+    const outgoing = state.theme === 'light'
+        ? toggle.querySelector('.icon-sun')
+        : toggle.querySelector('.icon-moon');
+    const incoming = state.theme === 'light'
+        ? toggle.querySelector('.icon-moon')
+        : toggle.querySelector('.icon-sun');
+
+    // Outgoing icon fades + rotates out
+    outgoing.classList.add('icon-exit');
+
+    // Incoming icon fades + rotates in on the next frame
+    requestAnimationFrame(() => {
+        incoming.classList.add('icon-enter');
+    });
+
     state.theme = state.theme === 'light' ? 'dark' : 'light';
     document.documentElement.setAttribute('data-theme', state.theme);
     localStorage.setItem('historyQuizTheme', state.theme);
+
+    // Let the icons settle to their final theme state
+    setTimeout(() => {
+        outgoing.classList.remove('icon-exit');
+        incoming.classList.remove('icon-enter');
+    }, 300);
 }
+
+// ========================================
+// Custom select dropdowns
+// ========================================
+
+function openSelect(selectEl) {
+    document.querySelectorAll('.custom-select').forEach(s => {
+        if (s !== selectEl) closeSelect(s);
+    });
+
+    const list = selectEl.querySelector('.select-list');
+    const trigger = selectEl.querySelector('.select-trigger');
+    const chevron = selectEl.querySelector('.select-chevron');
+
+    list.classList.add('open');
+    if (chevron) chevron.classList.add('rotate');
+    if (trigger) trigger.setAttribute('aria-expanded', 'true');
+
+    // Stagger option entrance: each option fades/slides in 80ms after the previous,
+    // starting at 80ms so the first choice appears alongside the dropdown shape
+    const options = list.querySelectorAll('.select-option');
+    options.forEach((opt, index) => {
+        opt.style.transitionDelay = `${(index + 1) * 80}ms`;
+    });
+
+    // Clear entry delays once all options have finished entering so hover stays crisp
+    const lastFinishMs = options.length * 80 + 200;
+    setTimeout(() => {
+        options.forEach(opt => { opt.style.transitionDelay = ''; });
+    }, lastFinishMs);
+}
+
+function closeSelect(selectEl) {
+    const list = selectEl.querySelector('.select-list');
+    const trigger = selectEl.querySelector('.select-trigger');
+    const chevron = selectEl.querySelector('.select-chevron');
+
+    list.classList.remove('open');
+    if (chevron) chevron.classList.remove('rotate');
+    if (trigger) trigger.setAttribute('aria-expanded', 'false');
+
+    const options = list.querySelectorAll('.select-option');
+    options.forEach(opt => { opt.style.transitionDelay = ''; });
+}
+
+function initCustomSelect(selectEl) {
+    const trigger = selectEl.querySelector('.select-trigger');
+    const list = selectEl.querySelector('.select-list');
+
+    trigger.addEventListener('click', () => {
+        const isOpen = list.classList.contains('open');
+        isOpen ? closeSelect(selectEl) : openSelect(selectEl);
+    });
+
+    selectEl.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            closeSelect(selectEl);
+            trigger.focus();
+        }
+    });
+
+    selectEl.querySelectorAll('.select-option').forEach(option => {
+        option.addEventListener('click', () => {
+            selectEl.setAttribute('data-value', option.dataset.value);
+            selectEl.querySelector('.select-value').textContent = option.textContent;
+            selectEl.querySelectorAll('.select-option').forEach(o => o.classList.remove('selected'));
+            option.classList.add('selected');
+            closeSelect(selectEl);
+            selectEl.dispatchEvent(new Event('change', { bubbles: true }));
+        });
+    });
+}
+
+function closeSelectsOnClickOutside(e) {
+    if (!e.target.closest('.custom-select')) {
+        document.querySelectorAll('.custom-select').forEach(closeSelect);
+    }
+}
+
+document.addEventListener('click', closeSelectsOnClickOutside);
 
 // ========================================
 // Event Listeners
@@ -789,7 +1022,7 @@ function toggleTheme() {
 elements.themeToggle.addEventListener('click', toggleTheme);
 
 elements.partSelect.addEventListener('change', (e) => {
-    state.currentPart = e.target.value;
+    state.currentPart = e.target.dataset.value;
 });
 
 elements.startBtn.addEventListener('click', resetQuiz);
@@ -801,6 +1034,7 @@ elements.nextBtn.addEventListener('click', nextQuestion);
 elements.retryBtn.addEventListener('click', resetQuiz);
 
 elements.newPartBtn.addEventListener('click', startNewPart);
+elements.backBtn.addEventListener('click', startNewPart);
 
 // Keyboard support
 document.addEventListener('keydown', (e) => {
@@ -828,3 +1062,5 @@ document.addEventListener('keydown', (e) => {
 // ========================================
 
 initTheme();
+initCustomSelect(elements.partSelect);
+initCustomSelect(elements.timerSelect);
